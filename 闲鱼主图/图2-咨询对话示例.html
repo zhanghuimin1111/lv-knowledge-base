@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 750px; height: 1000px;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: #f5f5f5;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .phone {
+    width: 640px; height: 920px;
+    background: #ededed;
+    border-radius: 32px;
+    padding: 30px 20px 20px;
+    display: flex; flex-direction: column;
+    gap: 16px;
+  }
+  /* WeChat style chat bubbles */
+  .msg-row { display: flex; flex-direction: column; }
+  .msg-row.me { align-items: flex-end; }
+  .msg-row.client { align-items: flex-start; }
+  .bubble {
+    max-width: 78%; padding: 16px 22px; border-radius: 20px;
+    font-size: 22px; line-height: 1.6; word-break: break-all;
+  }
+  .client .bubble { background: #fff; color: #333; border-top-left-radius: 4px; }
+  .me .bubble { background: #95ec69; color: #000; border-top-right-radius: 4px; }
+  .time {
+    font-size: 16px; color: #aaa; text-align: center;
+    margin: 8px 0;
+  }
+  .system-msg {
+    text-align: center; font-size: 18px; color: #999;
+    margin: 10px 0;
+  }
+  .stars { color: #f5a623; font-size: 24px; letter-spacing: 2px; }
+  .top-bar {
+    background: #ededed; padding: 10px 0;
+    text-align: center; font-size: 24px; font-weight: 700; color: #333;
+    border-bottom: 1px solid #ddd; padding-bottom: 14px;
+  }
+  .note {
+    position: absolute; top: 10px; right: 30px;
+    background: rgba(0,0,0,.6); color: #fff;
+    font-size: 16px; padding: 4px 12px; border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+<div style="position:relative;">
+  <div class="note">示例对话 · 真实服务流程</div>
+  <div class="phone">
+    <div class="top-bar">💬 客户咨询示例</div>
+
+    <div class="time">今天 14:22</div>
+
+    <div class="msg-row client">
+      <div class="bubble">你好，我需要写一篇竞聘主管的演讲稿，可以接吗？</div>
+    </div>
+
+    <div class="msg-row me">
+      <div class="bubble">您好！可以的，竞聘演讲是我们的高频品类✨<br>请告诉我以下信息：<br>① 竞聘什么岗位？<br>② 演讲时长几分钟？<br>③ 什么时候需要交稿？</div>
+    </div>
+
+    <div class="msg-row client">
+      <div class="bubble">竞聘销售主管，大概5分钟，后天下午要用，来得及吗？</div>
+    </div>
+
+    <div class="msg-row me">
+      <div class="bubble">完全来得及！5分钟约1000字，竞聘演讲稿99元，今天24点前就能交初稿，给您留充足的修改时间。</div>
+    </div>
+
+    <div class="msg-row client">
+      <div class="bubble">好的，价格可以。那我先拍下吗？</div>
+    </div>
+
+    <div class="msg-row me">
+      <div class="bubble">是的～您先拍下，我这边马上开始创作。完成后发您验收，不满意免费修改到满意为止😊</div>
+    </div>
+
+    <div class="time">当天 23:15</div>
+
+    <div class="msg-row me">
+      <div class="bubble">您好，初稿已写好～请您过目，有任何修改意见随时告诉我！📄</div>
+    </div>
+
+    <div class="msg-row client">
+      <div class="bubble">收到！我看了，写得很好！有一段我想加点个人经历，能帮我调整吗？</div>
+    </div>
+
+    <div class="msg-row me">
+      <div class="bubble">当然可以！您把那段经历发给我，我帮您融入进去，20分钟改好👍</div>
+    </div>
+
+    <div class="time">今天 23:42</div>
+
+    <div class="msg-row client">
+      <div class="bubble">太棒了！完美！我确认收货，给你好评<span class="stars">⭐⭐⭐⭐⭐</span></div>
+    </div>
+
+    <div class="msg-row me">
+      <div class="bubble">感谢您的信任！以后有写作需求随时找我，老客户有优惠哦～🙏</div>
+    </div>
+
+    <div class="system-msg">—— 以上为一次真实服务对话流程 ——</div>
+  </div>
+</div>
+</body>
+</html>

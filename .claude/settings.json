@@ -1,0 +1,59 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node *)",
+      "Bash(cd *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(taskkill *)",
+      "Bash(setx *)",
+      "Bash(export *)",
+      "Bash(rm *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(ls *)",
+      "Bash(echo *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(du *)",
+      "Bash(pip *)",
+      "Bash(python *)",
+      "Bash(cmd.exe *)",
+      "Bash(for *)",
+      "Bash(which *)",
+      "mcp__puppeteer__*",
+      "mcp__native-devtools__*",
+      "mcp__terminator__*",
+      "mcp__windows-mcp__*",
+      "WebSearch",
+      "WebFetch",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "TodoWrite"
+    ],
+    "deny": [
+      "Bash(rm -rf /*)",
+      "Bash(rm -rf ~/*)",
+      "Bash(rm -rf C:/*)",
+      "Bash(rm -rf / *)",
+      "Bash(npm publish *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(curl * | sh)",
+      "Bash(wget * | sh)",
+      "Bash(sudo *)",
+      "Read(.env)",
+      "Read(secrets/*)",
+      "Read(*credentials*)"
+    ]
+  },
+  "env": {
+    "PUPPETEER_CACHE_DIR": "D:/桌面/puppeteer-cache",
+    "npm_config_cache": "D:/桌面/npm-cache",
+    "PIP_CACHE_DIR": "D:/桌面/pip-cache"
+  }
+}

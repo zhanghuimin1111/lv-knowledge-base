@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "puppeteer": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@kirkdeam/puppeteer-mcp-server"
+      ],
+      "env": {
+        "PUPPETEER_CACHE_DIR": "D:/桌面/puppeteer-cache"
+      }
+    },
+    "terminator": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "terminator-mcp-agent@latest"
+      ],
+      "env": {
+        "LOG_LEVEL": "info"
+      }
+    },
+    "native-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "native-devtools-mcp"
+      ]
+    },
+    "windows-mcp": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "windows-mcp-server"
+      ]
+    }
+  }
+}

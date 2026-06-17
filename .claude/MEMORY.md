@@ -1,0 +1,3 @@
+- [Browser Automation Skill](memory/browser-automation-skill.md) — 完整的浏览器自动化工具集，含反检测隐身、网页采集、自动登录、数据提取
+- [Permission Automation & No C Drive](memory/permission-automation.md) — 消除权限弹窗 + 三重保障永不装C盘
+- [Full Desktop Automation](memory/full-desktop-automation.md) — 三层桌面自动化: MCP服务器 + Python脚本引擎 + 浏览器联动

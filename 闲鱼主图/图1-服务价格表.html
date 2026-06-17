@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 750px; height: 1000px;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .card {
+    width: 680px; height: 920px;
+    background: #fff; border-radius: 32px;
+    padding: 50px 45px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+    display: flex; flex-direction: column;
+  }
+  .header {
+    text-align: center; margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 8px; }
+  .header h1 {
+    font-size: 36px; font-weight: 800;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .header .sub {
+    font-size: 20px; color: #999; margin-top: 4px;
+  }
+  .divider {
+    height: 3px; background: linear-gradient(90deg, #667eea, #764ba2, transparent);
+    border-radius: 2px; margin-bottom: 24px;
+  }
+  .section { margin-bottom: 18px; }
+  .section-title {
+    font-size: 22px; font-weight: 700; color: #333;
+    padding: 8px 16px; background: #f0f0ff; border-radius: 10px;
+    display: inline-block; margin-bottom: 12px;
+  }
+  table {
+    width: 100%; border-collapse: collapse;
+  }
+  th, td {
+    padding: 12px 14px; text-align: left;
+    font-size: 20px;
+  }
+  th {
+    background: #667eea; color: #fff; font-weight: 600;
+  }
+  th:first-child { border-radius: 10px 0 0 10px; }
+  th:last-child { border-radius: 0 10px 10px 0; }
+  td { color: #444; border-bottom: 1px solid #eee; }
+  tr:last-child td { border-bottom: none; }
+  .price {
+    color: #e74c3c; font-weight: 700; font-size: 22px;
+  }
+  .tag {
+    display: inline-block; padding: 3px 10px; border-radius: 6px;
+    font-size: 16px; font-weight: 600;
+  }
+  .tag-hot { background: #ffe0e0; color: #e74c3c; }
+  .tag-new { background: #e0f0ff; color: #2980b9; }
+  .footer {
+    margin-top: auto; text-align: center;
+    font-size: 22px; color: #667eea; font-weight: 700;
+    padding-top: 16px; border-top: 2px dashed #eee;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <div class="icon">✍️</div>
+    <h1>AI 智能写作服务</h1>
+    <div class="sub">专业文案 · 原创保证 · 当天交付</div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="section">
+    <div class="section-title">📝 文案写作</div>
+    <table>
+      <tr><th>服务项目</th><th>参考价格</th><th>交付速度</th></tr>
+      <tr><td>朋友圈/小红书文案</td><td class="price">¥29起</td><td>1小时内</td></tr>
+      <tr><td>工作周报/月报总结</td><td class="price">¥39起</td><td>2小时内</td></tr>
+      <tr><td>读后感/观后感/征文</td><td class="price">¥49起</td><td>2小时内</td></tr>
+      <tr><td>竞聘演讲稿 <span class="tag tag-hot">热</span></td><td class="price">¥99起</td><td>3小时内</td></tr>
+      <tr><td>年终总结/述职报告</td><td class="price">¥99起</td><td>3小时内</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📊 PPT 代做</div>
+    <table>
+      <tr><th>服务项目</th><th>参考价格</th><th>交付速度</th></tr>
+      <tr><td>简单PPT（10页内）</td><td class="price">¥49起</td><td>24小时内</td></tr>
+      <tr><td>精美PPT（20页内）</td><td class="price">¥149起</td><td>48小时内</td></tr>
+      <tr><td>述职/路演PPT <span class="tag tag-new">新</span></td><td class="price">¥199起</td><td>48小时内</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📄 高阶定制</div>
+    <table>
+      <tr><th>服务项目</th><th>参考价格</th><th>交付速度</th></tr>
+      <tr><td>简历深度优化</td><td class="price">¥59起</td><td>6小时内</td></tr>
+      <tr><td>公众号/品牌文案</td><td class="price">¥199起</td><td>24小时内</td></tr>
+      <tr><td>商业计划书</td><td class="price">¥499起</td><td>3天内</td></tr>
+    </table>
+  </div>
+
+  <div class="footer">⬇ 点击「我想要」发送需求，免费评估报价 ⬇</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 750px; height: 1000px;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: #f0f4ff;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .card {
+    width: 680px; height: 920px;
+    background: #fff; border-radius: 28px;
+    padding: 45px 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.06);
+    display: flex; flex-direction: column;
+  }
+  .header {
+    text-align: center; margin-bottom: 32px;
+  }
+  .header .icon { font-size: 52px; margin-bottom: 6px; }
+  .header h2 { font-size: 34px; color: #222; font-weight: 800; }
+  .header p { font-size: 19px; color: #999; margin-top: 4px; }
+  .steps { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+  .step {
+    display: flex; align-items: flex-start; gap: 20px;
+    padding: 18px 20px; border-radius: 18px;
+    position: relative;
+  }
+  .step-num {
+    width: 60px; height: 60px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 800; color: #fff;
+    flex-shrink: 0; margin-top: 3px;
+  }
+  .s1 .step-num { background: linear-gradient(135deg, #667eea, #764ba2); }
+  .s2 .step-num { background: linear-gradient(135deg, #f093fb, #f5576c); }
+  .s3 .step-num { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+  .s4 .step-num { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+  .s5 .step-num { background: linear-gradient(135deg, #fa709a, #fee140); }
+  .s1 { background: #f8f6ff; }
+  .s2 { background: #fff5f7; }
+  .s3 { background: #f0faff; }
+  .s4 { background: #f0fff6; }
+  .s5 { background: #fffdf5; }
+  .step-content { flex: 1; }
+  .step-content h4 { font-size: 24px; color: #222; margin-bottom: 4px; }
+  .step-content p { font-size: 19px; color: #666; line-height: 1.5; }
+  .step-arrow {
+    position: absolute; left: 30px; bottom: -9px;
+    font-size: 22px; color: #ccc; z-index: 1;
+  }
+  .step:last-child .step-arrow { display: none; }
+  .footer {
+    text-align: center; margin-top: auto; padding-top: 16px;
+    font-size: 21px; color: #667eea; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <div class="icon">🔄</div>
+    <h2>服务流程</h2>
+    <p>下单 → 创作 → 交付，全程透明</p>
+  </div>
+
+  <div class="steps">
+    <div class="step s1">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>沟通需求</h4>
+        <p>点击「我想要」告诉我：主题、字数、交稿时间、具体要求。免费评估，即时报价。</p>
+      </div>
+      <div class="step-arrow">▼</div>
+    </div>
+
+    <div class="step s2">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>确认下单</h4>
+        <p>价格达成一致后，在闲鱼拍下商品（可只付定金），我开始创作。安全有保障。</p>
+      </div>
+      <div class="step-arrow">▼</div>
+    </div>
+
+    <div class="step s3">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>AI创作 + 人工精修</h4>
+        <p>AI智能生成初稿 + 人工逐句推敲润色，确保内容原创、逻辑清晰、有人味儿。</p>
+      </div>
+      <div class="step-arrow">▼</div>
+    </div>
+
+    <div class="step s4">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h4>交稿验收</h4>
+        <p>发送Word/PDF文档给您审阅，不满意免费修改，直到您满意为止。</p>
+      </div>
+      <div class="step-arrow">▼</div>
+    </div>
+
+    <div class="step s5">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <h4>确认收货</h4>
+        <p>满意后确认收货，交易完成✅ 老客户复购享专属优惠，欢迎随时回来！</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">⏱ 平均交付周期：急单2小时 · 普通单当天 · 大单2-3天</div>
+</div>
+</body>
+</html>
